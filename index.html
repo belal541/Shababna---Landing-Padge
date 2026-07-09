@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="مبادرة شبابنا - مبادرة شبابية تهدف لخدمة الشباب وتطوير مهاراتهم" />
+    <title>شباب مصر - المبادرة الشبابية</title>
+    <link rel="stylesheet" href="data/style.css" />
+    <link rel="shortcut icon" href="data/img/logo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- ====== PRELOADER ====== -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-ring">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="loader-text">جاري التحميل...</p>
+    </div>
+
+    <!-- ====== SCROLL PROGRESS ====== -->
+    <div id="scroll-progress" role="progressbar" aria-label="شريط تقدم التمرير"></div>
+
+    <!-- ====== BACK TO TOP ====== -->
+    <button id="back-top" aria-label="العودة للأعلى" title="العودة للأعلى">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- ====== NAVBAR ====== -->
+    <header id="navbar" role="banner">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="شباب مصر - الرئيسية">
+                <img src="data/img/logo.png" alt="شبابنا" class="logo-img" width="40" height="40" />
+                <span>شباب مصر</span>
+            </a>
+
+            <nav class="nav-links" role="navigation" aria-label="القائمة الرئيسية">
+                <a href="#hero">الرئيسية</a>
+                <a href="#about">عن المبادرة</a>
+                <a href="#achievements">الإنجازات</a>
+                <a href="#events">الفعاليات</a>
+                <a href="#upcoming">الفعاليات القادمة</a>
+                <a href="#stats">الإحصائيات</a>
+                <a href="#gallery">المعرض</a>
+                <a href="#contact">اتصل بنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="lang-toggle" aria-label="تبديل اللغة" title="English">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <span id="lang-label">EN</span>
+                </button>
+                <button id="theme-toggle" aria-label="تبديل السمة">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                </button>
+                <button id="menu-toggle" class="menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====== MOBILE MENU ====== -->
+    <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="القائمة المتنقلة">
+        <div class="mobile-menu-inner">
+            <nav>
+                <a href="#hero">الرئيسية</a>
+                <a href="#about">عن المبادرة</a>
+                <a href="#achievements">الإنجازات</a>
+                <a href="#events">الفعاليات</a>
+                <a href="#upcoming">الفعاليات القادمة</a>
+                <a href="#stats">الإحصائيات</a>
+                <a href="#gallery">المعرض</a>
+                <a href="#contact">اتصل بنا</a>
+            </nav>
+            <div class="mobile-social">
+                <a href="#" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                <a href="#" aria-label="انستغرام"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+                <a href="#" aria-label="لينكدإن"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                <a href="#" aria-label="تيك توك"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.08-.02 2.16-.02 3.24-.02v4.28c-.98-.13-1.96-.13-2.94-.02-.52.08-1.02.27-1.48.54-.46.27-.86.63-1.18 1.06-.32.43-.56.92-.72 1.44-.16.52-.22 1.07-.18 1.61v2.44c-.08.46-.08.92 0 1.38.08.46.24.9.46 1.3.22.4.52.75.88 1.02.36.27.78.46 1.22.56.44.1.9.1 1.34 0 .44-.1.86-.29 1.22-.56.36-.27.66-.62.88-1.02.22-.4.38-.84.46-1.3.08-.46.08-.92 0-1.38v-5.22c.96.68 2.06 1.12 3.22 1.28v4.02z"/></svg></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== MAIN CONTENT ====== -->
+    <main>
+
+        <!-- ====== HERO ====== -->
+        <section id="hero" class="hero-section">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-blob blob-1"></div>
+            <div class="hero-blob blob-2"></div>
+            <div class="hero-blob blob-3"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">✨ مبادرة شباب مصر</span>
+                    <h1 class="hero-title">
+                        <span class="highlight-gradient">شباب مصر</span>
+                        <br />
+                        <span class="typing-wrapper">
+                            <span id="hero-typing" class="typing-text"></span>
+                        </span>
+                    </h1>
+                    <p class="hero-desc">
+                        مبادرة شبابية تهدف إلى خدمة الشباب وتطوير مهاراتهم في مختلف المجالات
+                        عبر برامج تدريبية متنوعة، حضوريًا وعن بُعد.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary btn-ripple">
+                            <span>تعرف علينا</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#upcoming" class="btn btn-outline btn-ripple">
+                            <span>الفعاليات القادمة</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats-mini">
+                        <div><span>+70</span> <small>مشارك</small></div>
+                        <div><span>+8</span> <small>فعاليات</small></div>
+                        <div><span>+5</span> <small>شراكات</small></div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-frame">
+                        <img src="data/img/photo_2026-06-30_18-04-08%20(3).jpg" alt="مؤسس مبادرة شبابنا" loading="lazy" />
+                        <div class="hero-image-glow"></div>
+                    </div>
+                    <div class="hero-image-badge">مؤسس المبادرة</div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+        </section>
+
+        <!-- ====== ABOUT ====== -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <span class="section-tag">تعرف علينا</span>
+                <h2>من نحن</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>
+                        <strong>شباب مصر</strong> هي مبادرة شبابية تهدف إلى خدمة الشباب،
+                        مساعدتهم، وتقديم دورات تدريبية في مختلف المجالات،
+                        سواء عبر الإنترنت أو الحضور الشخصي.
+                    </p>
+                    <p>
+                        نؤمن بأن الشباب هم عماد المستقبل، ونعمل على تمكينهم بالمهارات
+                        والمعرفة التي تؤهلهم لسوق العمل والحياة.
+                    </p>
+                    <div class="about-cards">
+                        <div class="about-card">
+                            <div class="about-card-icon">🎯</div>
+                            <h4>الرؤية</h4>
+                            <p>شباب متمكن قادر على قيادة المستقبل</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">🚀</div>
+                            <h4>الرسالة</h4>
+                            <p>تمكين الشباب بالمهارات والمعرفة</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">💡</div>
+                            <h4>القيم</h4>
+                            <p>التعاون، الإبداع، التميز، المسؤولية</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-stat-ring">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="var(--glass-border)" stroke-width="6"/>
+                            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#grad-ring)" stroke-width="6" stroke-dasharray="314" stroke-dashoffset="60" stroke-linecap="round"/>
+                            <defs><linearGradient id="grad-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6C63FF"/><stop offset="100%" stop-color="#FF6584"/></linearGradient></defs>
+                        </svg>
+                        <div class="about-stat-content">
+                            <span class="about-stat-num" data-count="100">0</span>
+                            <span class="about-stat-label">شاب مستفيد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== ACHIEVEMENTS ====== -->
+        <section id="achievements" class="achievements-section">
+            <div class="section-header">
+                <span class="section-tag">إنجازاتنا</span>
+                <h2>رحلة الإنجازات</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="achievements-timeline">
+
+                <!-- Ach 1 -->
+                <div class="timeline-item" data-delay="0">
+                    <div class="timeline-marker"><span>1</span></div>
+                    <div class="timeline-card">
+                        <div class="timeline-image">
+                            <img src="data/img/photo_2026-06-30_18-44-23.jpg" alt="التعاون مع مؤسسة الاختيار" loading="lazy" />
+                        </div>
+                        <div class="timeline-body">
+                            <span class="timeline-date">٢٠ يونيو ٢٠٢٦</span>
+                            <h3>التعاون مع مؤسسة الاختيار</h3>
+                            <p>تعاون مع مؤسسة الاختيار المعتمدة من وزارة التضامن الاجتماعي، وإجراء لقاءات مع الشباب.</p>
+                            <div class="timeline-tag">شراكة استراتيجية</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ach 2 -->
+                <div class="timeline-item" data-delay="150">
+                    <div class="timeline-marker"><span>2</span></div>
+                    <div class="timeline-card">
+                        <div class="timeline-image">
+                            <img src="data/img/photo_2026-06-30_18-13-17.jpg" alt="اختيار سفير مبادرة شباب مصر" loading="lazy" />
+                        </div>
+                        <div class="timeline-body">
+                            <span class="timeline-date">٢١ يونيو ٢٠٢٦</span>
+                            <h3>سفير مبادرة شباب مصر</h3>
+                            <p>اختيار رئيس المبادرة كسفير لمبادرة شباب مصر من YPC، ومشاركة في ريادة الأعمال، وتكوين مجموعة من ٧٠ مشاركًا.</p>
+                            <div class="timeline-tag">تكريم</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ach 3 -->
+                <div class="timeline-item" data-delay="300">
+                    <div class="timeline-marker"><span>3</span></div>
+                    <div class="timeline-card">
+                        <div class="timeline-image">
+                            <img src="data/img/photo_2026-06-30_18-13-42.jpg" alt="التعاون مع تطبيق بداية" loading="lazy" />
+                        </div>
+                        <div class="timeline-body">
+                            <span class="timeline-date">يونيو ٢٠٢٦</span>
+                            <h3>التعاون مع تطبيق بداية</h3>
+                            <p>تطبيق بداية يجمع فرص التطوع والمسابقات والفرص في تطبيق واحد.</p>
+                            <a href="https://play.google.com/store/apps/details?id=bedaya.eg" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.341l-1.311 1.311-1.311-1.311 1.311-1.311 1.311 1.311zm-4.318-4.318l-1.311 1.311-1.311-1.311 1.311-1.311 1.311 1.311zm4.318 8.636l-1.311-1.311 1.311-1.311 1.311 1.311-1.311 1.311zm-4.318-4.318l-1.311-1.311 1.311-1.311 1.311 1.311-1.311 1.311zM12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8z"/></svg>
+                                تحميل التطبيق
+                            </a>
+                            <div class="timeline-tag">تطبيق</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ====== EVENTS ORGANIZED ====== -->
+        <section id="events" class="events-section">
+            <div class="section-header">
+                <span class="section-tag">فعالياتنا</span>
+                <h2>فعاليات نظمناها</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="events-container">
+
+                <!-- ====== EVENT 4: Front-End Workshop (HIGHLIGHT) ====== -->
+                <div class="events-featured events-shababna-highlight">
+                    <div class="events-featured-image shababna-highlight-image">
+                        <img src="data/img/photo_2026-06-30_18-04-08%20(2).jpg" alt="ورشة فرونت إند - شبابنا" loading="lazy" />
+                        <div class="events-featured-overlay shababna-overlay">
+                            <div class="shababna-badge-large">🌟 تم إنشاؤها وتنظيمها بواسطة <strong>شباب مصر</strong></div>
+                            <span class="events-featured-date">٢٠٢٦</span>
+                            <h3>ورشة فرونت إند</h3>
+                            <p>تطوير مهارات الواجهات الأمامية للمطورين الشباب</p>
+                        </div>
+                        <div class="shababna-glow-ring"></div>
+                    </div>
+                    <div class="events-featured-gallery shababna-gallery">
+                        <img src="data/img/photo_2026-06-30_18-04-08.jpg" alt="ورشة فرونت إند - صورة ١" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-04-08%20(3).jpg" alt="ورشة فرونت إند - صورة ٢" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-04-08 (4).jpg" alt="ورشة فرونت إند - صورة 3" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_03-15-50.jpg" alt="ورشة فرونت إند - صورة 4" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_03-15-49.jpg" alt="ورشة فرونت إند - صورة 5" loading="lazy" />
+                        <div class="shababna-gallery-badge">💻 ورشة تدريبية</div>
+                    </div>
+                </div>
+
+                <!-- ====== EVENT 1: Online Lecture - How to make money from home (HIGHLIGHT) ====== -->
+                <div class="events-featured events-shababna-highlight">
+                    <div class="events-featured-image shababna-highlight-image">
+                        <img src="data/img/photo_2026-07-02_03-25-38.jpg" alt="محاضرة أونلاين - كيف تكسب المال من المنزل" loading="lazy" />
+                        <div class="events-featured-overlay shababna-overlay">
+                            <div class="shababna-badge-large">🌟 تم إنشاؤها وتنظيمها بواسطة <strong>شباب مصر</strong></div>
+                            <span class="events-featured-date">يوليو ٢٠٢٦</span>
+                            <h3>محاضرة أونلاين: كيف تكسب المال من المنزل</h3>
+                            <p>محاضرة تفاعلية عبر الإنترنت لتعليم الشباب طرق كسب المال من المنزل</p>
+                        </div>
+                        <div class="shababna-glow-ring"></div>
+                    </div>
+                    <div class="events-featured-gallery shababna-gallery">
+                        <img src="data/img/photo_2026-07-02_03-25-38.jpg" alt="محاضرة أونلاين - صورة ١" loading="lazy" />
+                        <div class="shababna-gallery-badge">💻 محاضرة أونلاين</div>
+                    </div>
+                </div>
+
+                <!-- ====== EVENT 2: Online Webinar - AI with Marwa Muadh (HIGHLIGHT) ====== -->
+                <div class="events-featured events-shababna-highlight">
+                    <div class="events-featured-image shababna-highlight-image">
+                        <img src="data/img/photo_2026-07-02_03-26-33.jpg" alt="ندوة أونلاين - الذكاء الاصطناعي مع المدربة مروى معاذ" loading="lazy" />
+                        <div class="events-featured-overlay shababna-overlay">
+                            <div class="shababna-badge-large">🌟 تم إنشاؤها وتنظيمها بواسطة <strong>شباب مصر</strong></div>
+                            <span class="events-featured-date">يوليو ٢٠٢٦</span>
+                            <h3>ندوة أونلاين: الذكاء الاصطناعي</h3>
+                            <p>مع المدربة مروى معاذ - ندوة تفاعلية حول الذكاء الاصطناعي وتطبيقاته</p>
+                        </div>
+                        <div class="shababna-glow-ring"></div>
+                    </div>
+                    <div class="events-featured-gallery shababna-gallery">
+                        <img src="data/img/photo_2026-07-02_03-26-33.jpg" alt="ندوة الذكاء الاصطناعي - صورة ١" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_03-26-34.jpg" alt="ندوة الذكاء الاصطناعي - صورة ٢" loading="lazy" />
+                        <div class="shababna-gallery-badge">🤖 ندوة تفاعلية</div>
+                    </div>
+                </div>
+
+                <!-- ====== EVENT 3: Presentation and Speaking Skills Lecture (HIGHLIGHT) ====== -->
+                <div class="events-featured events-shababna-highlight">
+                    <div class="events-featured-image shababna-highlight-image">
+                        <img src="data/img/photo_2026-07-02_03-25-39.jpg" alt="محاضرة مهارات العرض والتحدث - المدرب كارم مصطفى" loading="lazy" />
+                        <div class="events-featured-overlay shababna-overlay">
+                            <div class="shababna-badge-large">🌟 تم إنشاؤها وتنظيمها بواسطة <strong>شباب مصر</strong></div>
+                            <span class="events-featured-date">يوليو ٢٠٢٦</span>
+                            <h3>محاضرة مهارات العرض والتحدث</h3>
+                            <p>مع المدرب كارم مصطفى - محاضرة تفاعلية لتطوير مهارات العرض والتحدث أمام الجمهور</p>
+                        </div>
+                        <div class="shababna-glow-ring"></div>
+                    </div>
+                    <div class="events-featured-gallery shababna-gallery">
+                        <img src="data/img/photo_2026-07-02_03-25-39.jpg" alt="محاضرة مهارات العرض والتحدث - صورة ١" loading="lazy" />
+                        <div class="shababna-gallery-badge">🎤 محاضرة تفاعلية</div>
+                    </div>
+                </div>
+
+                <!-- ====== EVENT 5: Mental Health Conference (regular) ====== -->
+                <div class="events-featured">
+                    <div class="events-featured-image">
+                        <img src="data/img/photo_2026-06-30_18-12-06.jpg" alt="مؤتمر الصحة النفسية" loading="lazy" />
+                        <div class="events-featured-overlay">
+                            <span class="events-featured-date">١٢ يونيو ٢٠٢٦</span>
+                            <h3>مؤتمر الصحة النفسية</h3>
+                            <p>استاد الإسكندرية</p>
+                        </div>
+                    </div>
+                    <div class="events-featured-gallery">
+                        <img src="data/img/photo_2026-06-30_18-12-06.jpg" alt="مؤتمر الصحة النفسية - صورة ١" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-12-06.jpg" alt="مؤتمر الصحة النفسية - صورة ٢" loading="lazy" />
+                    </div>
+                </div>
+
+                <!-- ====== NEW EVENT: AI Workshop with Marwa Maaz (HIGHLIGHT) ====== -->
+                <div class="events-featured events-shababna-highlight">
+                    <div class="events-featured-image shababna-highlight-image">
+                        <img src="data/img/photo_2026-07-09_14-36-04.jpg" alt="ورشة الذكاء الاصطناعي مع المدربة مروى معاذ" loading="lazy" />
+                        <div class="events-featured-overlay shababna-overlay">
+                            <div class="shababna-badge-large">🌟 تم إنشاؤها وتنظيمها بواسطة <strong>شباب مصر</strong></div>
+                            <span class="events-featured-date">يوليو ٢٠٢٦</span>
+                            <h3>ورشة الذكاء الاصطناعي مع المدربة مروى معاذ</h3>
+                            <p>تحت إشراف وزارة الشباب والرياضة - بحضور ٥٠ شابًا وفتاة في مركز شباب الأنفوشي</p>
+                        </div>
+                        <div class="shababna-glow-ring"></div>
+                    </div>
+                    <div class="events-featured-gallery shababna-gallery">
+                        <img src="data/img/photo_2026-07-09_14-35-49.jpg" alt="ورشة الذكاء الاصطناعي - صورة ١" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-35-47.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٢" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-35-50.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٣" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-36-06.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٤" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-35-54.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٥" loading="lazy" />
+                        <!-- Video: autoplay muted loop no controls -->
+                        <video src="data/img/IMG_8797.MP4" autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover; border-radius:4px;" alt="فيديو ورشة الذكاء الاصطناعي"></video>
+                        <img src="data/img/photo_2026-07-09_14-34-27.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٦" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-34-31.jpg" alt="ورشة الذكاء الاصطناعي - صورة ٧" loading="lazy" />
+                        <div class="shababna-gallery-badge">🤖 ورشة تدريبية</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ====== EVENTS PARTICIPATED ====== -->
+        <section id="events-participated" class="events-participated-section">
+            <div class="section-header">
+                <span class="section-tag">شاركنا في</span>
+                <h2>فعاليات شاركنا فيها</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="participated-grid">
+
+                <!-- ====== NEW: People of Purpose Forum (participation in organizing) ====== -->
+                <div class="participated-card featured" data-delay="0">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-06-30_18-06-01.jpg" alt="مشاركة شباب مصر في تنظيم ملتقى أهل الهدف" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-05-05.jpg" alt="مشاركة شباب مصر في تنظيم ملتقى أهل الهدف - صورة ٢" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">يونيو ٢٠٢٦</span>
+                        <h3>مشاركة في تنظيم ملتقى أهل الهدف</h3>
+                        <p>مشاركة أعضاء مبادرة شباب مصر في تنظيم ملتقى أهل الهدف، الذي استضافته كيان وطن للقيادة والتنمية.</p>
+                        <span class="participated-badge">🤝 مشاركة في التنظيم</span>
+                    </div>
+                </div>
+
+                <!-- Event: Climate & Sustainability Conference -->
+                <div class="participated-card featured" data-delay="150">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-07-02_02-14-23.jpg" alt="مشاركة شباب مصر في كلية الهندسة - مؤتمر المناخ والاستدامة" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_02-14-24.jpg" alt="مشاركة شباب مصر في كلية الهندسة - صورة ٢" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_02-14-25.jpg" alt="مشاركة شباب مصر في كلية الهندسة - صورة ٣" loading="lazy" />
+                        <img src="data/img/photo_2026-07-02_02-14-25%20(2).jpg" alt="مشاركة شباب مصر في كلية الهندسة - صورة ٤" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">١ يوليو ٢٠٢٦</span>
+                        <h3>مشاركة شباب مصر في كلية الهندسة - مؤتمر المناخ والاستدامة</h3>
+                        <p>مشاركة أعضاء مبادرة شباب مصر في فعالية ومؤتمر كلية الهندسة لمناقشة مسابقة متعلقة بالمناخ والاستدامة، بحضور وفود من وزارة الشباب والرياضة والعديد من المؤسسات.</p>
+                        <span class="participated-badge">🌍 مؤتمر المناخ والاستدامة</span>
+                    </div>
+                </div>
+
+                <!-- Event: Conference Founding Alexandria -->
+                <div class="participated-card" data-delay="300">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-06-30_18-03-32.jpg" alt="مؤتمر تأسيس الإسكندرية" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-03-35.jpg" alt="مؤتمر تأسيس الإسكندرية ٢" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-03-36.jpg" alt="مؤتمر تأسيس الإسكندرية ٣" loading="lazy" />
+                        <img src="data/img/photo_2026-06-30_18-03-38.jpg" alt="مؤتمر تأسيس الإسكندرية ٤" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">٢٨ أبريل ٢٠٢٦</span>
+                        <h3>مؤتمر تأسيس الإسكندرية</h3>
+                    </div>
+                </div>
+
+                <!-- Event: AI Lecture -->
+                <div class="participated-card" data-delay="450">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-06-30_18-12-57.jpg" alt="محاضرة الذكاء الاصطناعي" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">٢٤ يونيو ٢٠٢٦</span>
+                        <h3>محاضرة الذكاء الاصطناعي</h3>
+                        <p>مكتبة الإسكندرية</p>
+                    </div>
+                </div>
+
+                <!-- Event: AI and Mind War -->
+                <div class="participated-card featured" data-delay="600">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-07-01_02-07-03.jpg" alt="مشاركة شباب مصر في حدث الذكاء الاصطناعي وحرب العقول" loading="lazy" />
+                        <img src="data/img/photo_2026-07-01_02-07-04.jpg" alt="مشاركة شباب مصر في حدث الذكاء الاصطناعي وحرب العقول - ٢" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">يوليو ٢٠٢٦</span>
+                        <h3>حدث الذكاء الاصطناعي وحرب العقول</h3>
+                        <p>حضور أعضاء مبادرة شباب مصر في حدث الذكاء الاصطناعي وحرب العقول بمشاركة وفود من وزارة الشباب والرياضة والعديد من المؤسسات.</p>
+                        <span class="participated-badge">🌟 مشاركة مميزة</span>
+                    </div>
+                </div>
+
+                <!-- ====== NEW EVENT: National Security Conference ====== -->
+                <div class="participated-card featured" data-delay="700">
+                    <div class="participated-gallery">
+                        <img src="data/img/photo_2026-07-09_14-34-48.jpg" alt="مشاركة شباب مصر في مؤتمر الأمن القومي" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-34-45.jpg" alt="مشاركة شباب مصر في مؤتمر الأمن القومي - صورة ٢" loading="lazy" />
+                        <img src="data/img/photo_2026-07-09_14-34-34.jpg" alt="مشاركة شباب مصر في مؤتمر الأمن القومي - صورة ٣" loading="lazy" />
+                    </div>
+                    <div class="participated-body">
+                        <span class="participated-date">يوليو ٢٠٢٦</span>
+                        <h3>مشاركة أعضاء مبادرة شباب مصر في مؤتمر الأمن القومي</h3>
+                        <p>مشاركة أعضاء مبادرة شباب مصر في مؤتمر الأمن القومي، بحضور نخبة من الخبراء والمتخصصين.</p>
+                        <span class="participated-badge">🇪🇬 مشاركة وطنية</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ====== UPCOMING EVENTS (no registration form) ====== -->
+        <section id="upcoming" class="upcoming-section">
+            <div class="section-header">
+                <span class="section-tag">قريبًا</span>
+                <h2>الفعاليات القادمة</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="upcoming-container">
+                <div class="upcoming-card">
+                    <div class="upcoming-badge">✨ قريبًا</div>
+                    <h3>Ai - Cyber Securely Event</h3>
+                    <p class="upcoming-location">📍 قاعة المؤتمرات</p>
+
+                    <!-- Register Button - shows message on click -->
+                    <button id="reg-reveal-btn" class="btn btn-primary btn-ripple reg-reveal-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        <span>تسجيل</span>
+                    </button>
+
+                    <!-- Info message (hidden by default) -->
+                    <div id="register-info" class="register-info" style="display:none;">
+                        <div class="info-icon">📢</div>
+                        <h4>سيتم الإعلان قريبًا</h4>
+                        <p>جميع التفاصيل والتسجيل سيكون متاحًا قريبًا. تابعونا!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== STATISTICS ====== -->
+        <section id="stats" class="stats-section">
+            <div class="section-header">
+                <span class="section-tag">أرقامنا</span>
+                <h2>إحصائيات المبادرة</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card" data-count="150" data-label="عضو">
+                    <div class="stat-icon">👥</div>
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">عضو</span>
+                </div>
+                <div class="stat-card" data-count="12" data-label="فعالية">
+                    <div class="stat-icon">📅</div>
+                    <span class="stat-number" data-target="12">0</span>
+                    <span class="stat-label">فعالية</span>
+                </div>
+                <div class="stat-card" data-count="8" data-label="دورة">
+                    <div class="stat-icon">🎓</div>
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label">دورة</span>
+                </div>
+                <div class="stat-card" data-count="5" data-label="شريك">
+                    <div class="stat-icon">🤝</div>
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">شريك</span>
+                </div>
+                <div class="stat-card" data-count="70" data-label="شهادة">
+                    <div class="stat-icon">🏅</div>
+                    <span class="stat-number" data-target="70">0</span>
+                    <span class="stat-label">شهادة</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== GALLERY ====== -->
+        <section id="gallery" class="gallery-section">
+            <div class="section-header">
+                <span class="section-tag">معرض الصور</span>
+                <h2>معرض المبادرة</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-masonry" id="gallery-masonry">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+        <!-- ====== CONTACT ====== -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">تواصل معنا</span>
+                <h2>ابقَ على تواصل</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <div><strong>البريد الإلكتروني</strong><span>info@shababna.org</span></div>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <div><strong>الموقع</strong><span>الإسكندرية، مصر</span></div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://www.facebook.com/people/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B4%D8%A8%D8%A7%D8%A8-%D9%85%D8%B5%D8%B1/61585618173077/" target="_blank" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" aria-label="انستغرام"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+                        <a href="#" aria-label="لينكدإن"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                        <a href="#" aria-label="تيك توك"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.08-.02 2.16-.02 3.24-.02v4.28c-.98-.13-1.96-.13-2.94-.02-.52.08-1.02.27-1.48.54-.46.27-.86.63-1.18 1.06-.32.43-.56.92-.72 1.44-.16.52-.22 1.07-.18 1.61v2.44c-.08.46-.08.92 0 1.38.08.46.24.9.46 1.3.22.4.52.75.88 1.02.36.27.78.46 1.22.56.44.1.9.1 1.34 0 .44-.1.86-.29 1.22-.56.36-.27.66-.62.88-1.02.22-.4.38-.84.46-1.3.08-.46.08-.92 0-1.38v-5.22c.96.68 2.06 1.12 3.22 1.28v4.02z"/></svg></a>
+                        <a href="#" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <p>📍 الإسكندرية، مصر</p>
+                        <small>خريطة الموقع</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="data/img/logo.png" alt="شبابنا" class="logo-img" width="36" height="36" />
+                    <span>شباب مصر</span>
+                </a>
+                <p>مبادرة شبابية لخدمة الشباب وتطوير مهاراتهم</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>روابط سريعة</h4>
+                    <a href="#hero">الرئيسية</a>
+                    <a href="#about">عن المبادرة</a>
+                    <a href="#achievements">الإنجازات</a>
+                    <a href="#events">الفعاليات</a>
+                </div>
+                <div>
+                    <h4>تابعنا</h4>
+                    <a href="https://www.facebook.com/people/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B4%D8%A8%D8%A7%D8%A8-%D9%85%D8%B5%D8%B1/61585618173077/" target="_blank">فيسبوك</a>
+                    <a href="#">انستغرام</a>
+                    <a href="#">لينكدإن</a>
+                    <a href="#">تيك توك</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; ٢٠٢٦ <strong>شباب مصر</strong>. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- ====== LIGHTBOX ====== -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="عارض الصور">
+        <button id="lightbox-close" aria-label="إغلاق">&times;</button>
+        <img id="lightbox-img" src="" alt="" />
+    </div>
+
+    <script src="data/master.js"></script>
+</body>
+</html>
